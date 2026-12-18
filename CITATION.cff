@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "Empirical research: from data to results. Seminar on Research Methodologies (PhD, UE-UBI)"
+authors:
+  - family-names: Afonso
+    given-names: Tiago Lopes
+    orcid: "https://orcid.org/0000-0002-6120-0634"
+    affiliation: "Universidade da Beira Interior"
+repository-code: "https://github.com/tiagolafonso/smi-empirical-research"
+keywords:
+  - research methods
+  - econometrics
+  - reproducibility
+  - data visualisation
+  - R

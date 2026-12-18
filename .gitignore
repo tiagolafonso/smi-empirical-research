@@ -1,0 +1,11 @@
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
